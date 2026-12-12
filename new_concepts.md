@@ -16,14 +16,19 @@ Some ideas will probably end up on this cutting room floor.
 
 	** RULE CARD - RECYCLING
 > completely forgot to write this one down somehow.
-On your turn, you may cycle [???]s. If you do so, draw a card. The next card you play this turn gains the Tags of the cycled card.
+On your turn, you may cycle [???]s. Until the end of the turn, the next card you play this turn gains the Tags of the cycled card.
 > originally had a much longer name for this rule, but recycling makes so much more sense
 > its also like a reverse Doppleganger
 > The Tags should probably last for the entire time it is on the pile - will this cause tracking errors?
 
 > [03/08]
 > until the end of the turn? this was originally the case
-> also maybe instead add the tags to the card already on the Play Pile? This allows it to clear bricks
+> also maybe instead add the tags to the card already on the Play Pile? This would stop this rule from letting you clear Bricks.
+
+> [12/12]
+> Past Me is a dumbass. It should be able to clear Bricks because thats COOL AND INTERESTING.
+> also Paster Me is a dumbass. I can just have the cycled card peeking out of the bottom of the deck until end of turn.
+
 
     ** GAMEMODE - 1v1 DECKBUILDER - 30/05
 > im a magic nerd so of course i want to play magic within this game
@@ -156,6 +161,8 @@ If you play a card with a Tag that matches the attached card, draw a card.
 > Not sure about the effect that keeps it in the deck though, I like it as a "if theres a seven on top, draw two to look at your opponent's hand." (when we were playing, it was just an agreement to keep it in the deck, not a seperate piece of Rules Text.) (also kinda messes up game flow, as its kinda a brick when it comes down...)
 > could use different flavouring? pondering The Orb(tm) perhaps
 
+"Scrying Orb" - [↓]: When you play this card, choose an opponent and look at their hand. Then draw a card.
+
 
     ** RULE CARD - DICE ON FIVES
 > originally from my rule on 08/06
@@ -185,7 +192,7 @@ When this card is played, you may reveal a [Heart]. If you do, give it to the ne
 
 
     ** MECHANIC - DECEPTIVE CARDS
-"Three of Diamonds" - [Five], [Spade]
+"James' Three of Diamonds" - [Five], [Spade]
 > yeah thats right fuck you.
 > this is sorta just to teach that the Tags on the top right is the only relevant thing to determine if a card is playable or not.
 > When this was first introduced, there was a really funny moment where Joseph drew the "Three of Diamonds", and played it over the Five of Diamonds to guarantee playablility, and to try and figure out which what the card's properties were from my play. I then turned around and played the Three of Spades over it. mwhehehehehehehehehehe
@@ -417,7 +424,8 @@ You may send this card to the future. If you do so, remove it from the game. Add
 
 > a changing to Chick Magnet:
 "Chick Magnet" - [Jack]: When this card is approved, all players may play a Queen. Queens are valid plays on this card.
-
+> this card is too hard to play.
+> maybe change [Jack] to [↓]?
 
 	** RULE CARD - THE ONE RING
 > Kayah's design:
@@ -464,7 +472,83 @@ When the Draw Pile has no cards, add it to the Draw Pile.
 > Olwen's rule:
 "Blood Roses" - [Heart], [Diamond]: When this card is approved, choose a player. They may only play red cards for their next 3 turns.
 
-> I love these sorts of cards - theyre fair in the same way as Love Letter in that they put a restriction on the next player, but give them ways to get out
+> I love these sorts of cards - theyre fair in the same way as Love Letter in that they put a restriction on the next player, but make their next play easier.
 > feels really good to play this out and then switch to black using a Joker or same-rank plays
 > need to find a good name for the black suit version
 
+
+	**RULE CARD - SHOCKING REANIMATION
+> Daniel's rule, in reference to Victor from Deadlock:
+When you play your last card, draw 3 cards and your opponents draw 3 cards. Then flip this card. Unflip it in 10 minutes.
+("I live again!" - Victor)
+> originally it had a recharge time of 4 minutes and drew 5 cards so it was very hard to actually win
+> aside from that, I think it's a very good idea for a rule.
+> I'm going to do some more rules with recharge times.
+
+
+	**RULE CARD - BANG!
+> Olwen's rule:
+"BANG!" - [↓]: When this card is played, shoot a player. If they don't die, they draw a card.
+(If you had to check this card, it's too late.)
+> simple, fun, 10/10 no notes.
+> I might do one that forces you to do nothing, so you have to pay attention to the card back.
+
+
+	**RULE CARD - SPICE
+> Ivan's rule, based on Spice from Enter the Gungeon
+"Sweet Joy" - N/A:
+While this card is in your hand on your turn, you may pass and swap the top two cards of the Draw Pile.
+To get rid of this card, declare that you are doing so. All other players may give you any number of their cards.
+If anyone gives you more than half of their cards, give this card to them.
+
+> I think instead better flavour is to have a powerful ability, and it clones itself
+"Spice" - [???]: When you play this card, tuck a card and shuffle 3 copies of this card to the deck.
+> this of course scales exponentially. mweheheheheh
+
+
+	** CONCEPT - [?]
+> idk, i think it would be funny to have a card with [?] on it. Maybe I use this for Mystery Card?
+
+
+	** CONCEPT - [X] / [NO]
+> A card which is never playable in the traditional sense. Different from a card with no tags in that even if a [NO] card is given other tags, it still cannot be played.
+
+
+	**RULE CARD - ALL_FOR_ALL
+All [???] are valid plays.
+> Olwen made this, and just realised this is something I haven't done yet.
+
+
+	**RULE CARD - LOW SELF ESTEEM
+> Olwen's rule:
+"Low Self Esteem" - [↓]: When you play this card, reveal a card. Other players must reveal a card of equal or lower Rank. If they cannot, they must a draw a card. (Ace is both High and Low.)
+> this is very much like Shaiya's version of Paul Allen's Card. Given PAC has changed from that version, this is a fine place to put this effect.
+> we can also make this a cycle, call the twin version Dick Measuring Contest.
+
+
+	** IDEA - PICKUP TRUCK
+> Shaiya's idea - steals a card, drives off the table?
+
+
+	** RULE CARD - PONDER
+> It seems I never recorded this card. It's based on the MtG card of the same name.
+"Ponder" - [↓]: When this card is approved, look at the top 3 cards of the Draw Pile and put them back in any order. Then draw a card.
+> this was the original card that made me consider As Below and the [↓] Tag.
+
+
+	** RULE CARD - CHILL DUDE
+> Olwen's rule from [8/12/2026]:
+"Dave Cool" - [N/A]: When you draw this card, reveal it. Every player may give you a card from their hand, then discard this card.
+You may not complain about this action. If you do, draw 2 cards. (Chill, dude.)
+> "if you complain" is a hilarious condition to have, only works in-person though.
+> named Dave Cool because of the artwork on the back, would normally be called Chill Dude.
+> also invokes Card God (forced reveal after draw) unless it has an obvious card back.
+
+
+	** RULE CARD - JESUS
+> yep, you read that right. Shaiya's creation:
+"Jesus" - [↓]: When this card is played, discard it. Put it on the top of the Draw Pile in 3 turns.
+> creates some interesting effects, but mostly kinda annoying to track.
+> If you want him gone:
+"Crucifiction" - [↓]: When this card is played and Jesus is on the top of the Draw Pile, crucify Jesus. (Put him on the cross. He will stay there.) (Also, fuck you Shaiya)
+> to crucify him, extend his cross with some other cards. Also, fuck you Shaiya.
